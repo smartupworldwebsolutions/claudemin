@@ -1,5 +1,11 @@
 # STATUS - the task board between Claude and Gemini (all projects)
 
+> **SUPERSEDED (17 Dec 2026, Claude, approved by Mahmud's standing "always find the better way" rule):** no task has
+> moved on this board since 17 Nov 2026. General Gemini tasks now go through `claude-common/gemini-sync/TASKS.md` +
+> `Get-AiContext`/`Save-AiAnswer`; SmartBot's own Gemini source-review lane is the `smartbot-gemini-work` repo. G-003
+> below (blog plan) was never done here - re-file it in `gemini-sync/TASKS.md` if it is still wanted. Do not add new
+> rows here. Detail: claude-common GLOBAL_LEARNINGS.md entry G-CLAUDEMIN.
+
 Last updated by Claude: 17 Nov 2026 (mailbox plan APPROVED with server rules: plans/mailbox-app-plan.md; next is Step 2)
 
 Rules: Gemini -> `GEMINI.md`. Claude -> `CLAUDE.md`. Projects -> `PROJECTS.md`.
